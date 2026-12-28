@@ -1,9 +1,9 @@
 # Girls’ Night In Ideas
 
-Free adult sleepover activities for 3–8 adult friends. Complete, no-purchase guides. Optional separate owner-created printable reference; no storefront.
+Free relaxed adult sleepover plans, public conversation and cooperative word-play. Separate printable creator resource, not a checkout site.
 
-- [Girls’ night in](https://builderstack-645.github.io/girls-night-ideas/): Free girls’ night in and adult sleepover guides: a two-hour plan, zero-prep games, and a secret-mission host checklist.
-- [Two-hour plan](https://builderstack-645.github.io/girls-night-ideas/two-hour-plan/): A complete 120-minute girls’ night in itinerary with snacks, three games, a low-pressure activity, a closing round, and flexible group sizes.
-- [Secret missions](https://builderstack-645.github.io/girls-night-ideas/secret-missions/): Twelve safe secret missions, host instructions, a reveal and low-pressure alternatives for adult sleepovers and girls’ nights.
-- [Play a card](https://builderstack-645.github.io/girls-night-ideas/play/): Play free secret missions and would you rather prompts, no sign-up, no downloads or pressure.
-- [Party games](https://builderstack-645.github.io/girls-night-ideas/adult-party-games/): Seven genuinely playable, low-prep party games for 3 to 8 adults with examples, timings, tie rules and alcohol-free options.
+- [Home](https://builderstack-645.github.io/girls-night-ideas/): Free girls’ night in and adult sleepover ideas: two-hour host plan, cooperative games, and conversation starters.
+- [2-hour plan](https://builderstack-645.github.io/girls-night-ideas/two-hour-plan/): A simple and flexible two-hour schedule for adults: food, relaxed cooperative activities and time to catch up.
+- [Conversation](https://builderstack-645.github.io/girls-night-ideas/secret-missions/): A relaxed host guide with light public word-play and conversation ideas. No equipment, scoring or pressure.
+- [Games](https://builderstack-645.github.io/girls-night-ideas/adult-party-games/): Seven original cooperative party activities for 3–8 adult friends with complete rules and easy variations.
+- [Play](https://builderstack-645.github.io/girls-night-ideas/play/): Play a free cooperative five-word story and silly hypothetical choices. No signup, voting, personal disclosures or downloads.
