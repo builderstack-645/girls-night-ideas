@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://builderstack-645.github.io/girls-night-ideas/sitemap.xml
